@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Inter, sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#e5e7eb;
+}
+
+.card{
+    width:420px;
+    background:#1a1a1a;
+    border:1px solid #2c2c2c;
+    border-radius:16px;
+    padding:28px;
+    transition:0.3s;
+}
+
+.card:hover{
+    border-color:#ffa116;
+}
+
+.top{
+    display:flex;
+    align-items:center;
+    gap:16px;
+}
+
+.avatar{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#262626;
+    border:2px solid #ffa116;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    font-weight:bold;
+    color:#ffa116;
+}
+
+.name{
+    font-size:24px;
+    font-weight:600;
+}
+
+.role{
+    color:#9ca3af;
+    margin-top:4px;
+}
+
+.bio{
+    margin-top:22px;
+    color:#cfcfcf;
+    line-height:1.6;
+}
+
+.stats{
+    margin-top:24px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+}
+
+.stat{
+    background:#222;
+    border-radius:10px;
+    padding:12px;
+    text-align:center;
+}
+
+.stat h3{
+    color:#ffa116;
+    margin-bottom:4px;
+}
+
+.skills{
+    margin-top:24px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#262626;
+    color:#d1d5db;
+    border-radius:20px;
+    padding:6px 12px;
+    font-size:13px;
+}
+
+.btn{
+    display:block;
+    margin-top:28px;
+    text-align:center;
+    text-decoration:none;
+    background:#ffa116;
+    color:black;
+    font-weight:600;
+    padding:12px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ffb84d;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+
+    <div class="top">
+        <div class="avatar">HR</div>
+
+        <div>
+            <div class="name">Harshavardhan</div>
+            <div class="role">Developer • Problem Solver</div>
+        </div>
+    </div>
+
+    <p class="bio">
+        Hello, This is Harshavardhan.
+        Currently exploring React, DSA, and Django.
+        Always learning, always curious.
+    </p>
+
+    <div class="stats">
+        <div class="stat">
+            <h3>React</h3>
+            <p>Frontend</p>
+        </div>
+    </div>
+
+    <div class="skills">
+        <span class="skill">Java</span>
+        <span class="skill">DSA</span>
+        <span class="skill">React</span>
+        <span class="skill">Spring Boot</span>
+        <span class="skill">Python</span>
+    </div>
+
+    <a href="https://www.linkedin.com/in/avula-harsha-vardhan-reddy-b21152289/" target="_blank" class="btn">View Profile</a>
+
+</div>
+
+</body>
+</html>
